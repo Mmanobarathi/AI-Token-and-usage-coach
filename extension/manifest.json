@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "AI Footprint Coach",
+  "version": "0.1.0",
+  "description": "Shows the energy, CO2 and water of each AI message, and helps you use less.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AI Footprint Coach"
+  }
+}
