@@ -9,8 +9,15 @@
   },
   "content_scripts": [
     {
-      "matches": ["https://chatgpt.com/*"],
-               "js": ["lib/o200k_base.js", "calculator.js", "content.js"]   
+      "matches": [
+        "https://chatgpt.com/*"
+      ],
+      "js": [
+        "lib/o200k_base.js",
+        "calculator.js",
+        "coach.js",
+        "content.js"
+      ]
     }
   ]
 }
